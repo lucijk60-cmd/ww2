@@ -1,0 +1,6 @@
+{
+  "name": "OpenManus AI Workspace",
+  "description": "Full-stack AI agent workspace for software development, website generation, file management, tool calling, and task orchestration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

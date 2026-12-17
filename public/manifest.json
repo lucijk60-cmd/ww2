@@ -1,0 +1,16 @@
+{
+  "name": "OpenManus AI Workspace",
+  "short_name": "OpenManus",
+  "description": "Full-stack AI agent workspace for software development, website generation, file management, and task orchestration.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1020",
+  "theme_color": "#0B1020",
+  "icons": [
+    {
+      "src": "/src/assets/images/avatar_workspace_user_1797497935092.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
